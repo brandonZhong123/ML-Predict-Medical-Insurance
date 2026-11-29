@@ -1,0 +1,21 @@
+0   id                    295451 non-null  int64    
+ 2   region                295451 non-null  str    
+ 4   price                 295451 non-null  object 
+ 5   year                  295425 non-null  float64
+ 6   manufacturer          284659 non-null  str    
+ 7   model                 292092 non-null  str    
+ 8   condition             159961 non-null  str    
+ 9   cylinders             215284 non-null  str    
+ 10  fuel                  294320 non-null  str    
+ 11  odometer              291415 non-null  float64
+ 12  title_status          288635 non-null  str    
+ 13  transmission          293895 non-null  str         
+ 17  type                  279642 non-null  str                
+ 22  state                 295451 non-null  str    
+ 23  lat                   295302 non-null  float64
+ 24  long                  295302 non-null  float64             
+ 37  odometer_broken       295451 non-null  int64  
+ 38  odometer_rolled_over  295451 non-null  int64  
+
+
+keep
