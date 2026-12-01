@@ -1,7 +1,9 @@
 import tarfile
-import pathlib as Path
+from pathlib import Path
 import urllib.request
 import pandas as pd
+from sklearn.model_selection import train_test_split
+import matplotlib.pyplot as plt
 def load_data(path, url, csv_path):
 
     # Opens path and allows user to manipulate
@@ -24,13 +26,24 @@ def load_data(path, url, csv_path):
     # Return as a panda data frame after reading the csv
     return pd.read_csv(Path(csv_path))
 
-data = load_data()
+data = pd.read_csv("datasets/insurance.csv")
 
-data.head()
-data.info()
-data["feature"].value_counts()
-data.describe()
-data.hist(bins, fig_size)
+strata = data["smoker"] + "_" + data["sex"]
+train_set, test_set = train_test_split(
+    data,
+    test_size=0.2,
+    random_state=42,
+    stratify=strata 
+)
+
+
+
+
+
+
+
+
+
 
 
 
